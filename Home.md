@@ -18,8 +18,8 @@ Encode video as h264 in mp4 file
 gst-launch-1.0 videotestsrc ! x264enc ! h264parse ! mpegtsmux ! filesink location=test.mp4
 ```
 
-Encode h264 video and mp3 audio in mp4 file
+Encode h264 video and aac audio in mp4 file
 ```
-gst-launch-1.0 videotestsrc ! videoscale ! x264enc ! queue ! mux.video_0 audiotestsrc ! audioconvert ! lamemp3enc ! queue ! mux.audio_0 mp4mux name=mux ! filesink location=myfile.mp4  -e 
+gst-launch-1.0 videotestsrc ! videoscale ! x264enc ! queue ! mux.video_0 audiotestsrc ! audioconvert ! faac ! queue ! mux.audio_0 mp4mux name=mux ! filesink location=myfile.mp4  -e 
 ```
  
