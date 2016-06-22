@@ -32,3 +32,8 @@ Receive and play h264 video and aac audio stream
 ```
 gst-launch-1.0 udpsrc port=5010 ! queue ! decodebin name=b ! queue ! autovideosink b. ! queue ! autoaudiosink
 ```
+
+Stream over fdsrc/fdsink
+```
+gst-launch-1.0 audiotestsrc ! audio/x-raw,rate=44100,channels=2 ! queue ! audioconvert ! faac bitrate=128000 ! audio/mpeg,mpegversion=4, stream-format=raw ! aacparse ! queue ! muxer. videotestsrc ! video/x-raw,format=BGRA,width=1280,height=720,framerate=25/1 ! queue ! videoconvert ! queue ! x264enc ! video/x-h264,alignment=au,stream-format=byte-stream,profile=main ! h264parse ! queue ! mpegtsmux name=muxer ! tsparse ! fdsink | gst-launch-1.0 fdsrc ! queue ! decodebin name=b ! queue ! autovideosink b. ! queue ! autoaudiosink
+```
