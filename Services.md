@@ -18,3 +18,19 @@ Handles a single Remote Stream fx. to Akamai etc.
 It supports interpreting service in the form that it takes in 2 audio streams where the second stream will mute the first stream when decay reaches a certain level and unmutes when it falls down again.
 
 It also supports multiple ways of muxing, fx. flvmux
+
+### API
+#### /levels
+Lists adjustable levels
+
+Example
+```
+[
+  {
+    "id": "a",
+    "name": "Input A",
+    "level": 1.0,
+  }
+]
+```
+   
