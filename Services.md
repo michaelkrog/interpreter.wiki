@@ -12,6 +12,8 @@ Sets up a stream based on a video stream and audio stream for use on the Local N
 ## Remote Stream Manager Service
 Manages Remote Stream Service by starting up new containers for each new Remote Stream Service needed. It does so through the Docker API.
 
+Written in Java and uses https://github.com/spotify/docker-client.
+
 ## Remote Stream Service (can multiply)
 Handles a single Remote Stream fx. to Akamai etc. 
 
