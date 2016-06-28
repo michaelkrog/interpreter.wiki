@@ -14,6 +14,8 @@ Manages Remote Stream Service by starting up new containers for each new Remote 
 
 Written in Java and uses https://github.com/spotify/docker-client.
 
+Is this really the only default service which simply starts up other services?
+
 ## Remote Stream Service (can multiply)
 Handles a single Remote Stream fx. to Akamai etc. 
 
