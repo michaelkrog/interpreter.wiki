@@ -6,7 +6,7 @@ Grabs raw video from input and encodes into specified streams, fx. 3 h264 stream
 ## Audio Encoder Service
 Grabs raw audio input and encodes into specified streams.
 
-## Local Stream Service
+## Preview Stream Service
 Sets up a stream based on a video stream and audio stream for use on the Local Network.
 
 ## Remote Stream Manager Service
